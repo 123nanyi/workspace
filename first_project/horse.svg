@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="A majestic horse in a meadow">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78bdf7"/>
+      <stop offset="62%" stop-color="#ffe0b3"/>
+      <stop offset="100%" stop-color="#79b55b"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b8733c"/>
+      <stop offset="55%" stop-color="#7b431f"/>
+      <stop offset="100%" stop-color="#4d2b1d"/>
+    </linearGradient>
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dx="0" dy="10" result="offsetblur"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="980" cy="120" r="58" fill="#ffd66b" opacity="0.95"/>
+  <circle cx="980" cy="120" r="96" fill="#ffd66b" opacity="0.18"/>
+
+  <g opacity="0.75" fill="#ffffff">
+    <ellipse cx="190" cy="135" rx="80" ry="28"/>
+    <ellipse cx="250" cy="118" rx="92" ry="36"/>
+    <ellipse cx="322" cy="140" rx="86" ry="29"/>
+    <ellipse cx="790" cy="205" rx="74" ry="26"/>
+    <ellipse cx="850" cy="188" rx="88" ry="34"/>
+    <ellipse cx="920" cy="210" rx="72" ry="25"/>
+  </g>
+
+  <path d="M0 460 C130 375 230 420 330 360 C470 280 590 455 720 360 C865 250 995 420 1200 330 L1200 520 L0 520 Z" fill="#5d965f" opacity="0.72"/>
+  <path d="M0 515 C170 430 270 500 435 410 C600 320 690 520 850 430 C1010 340 1110 455 1200 410 L1200 560 L0 560 Z" fill="#427f4d" opacity="0.82"/>
+  <rect y="535" width="1200" height="265" fill="#4f9b45"/>
+
+  <g stroke-linecap="round" opacity="0.7">
+    <path d="M90 740 l-18 -44 M120 760 l18 -52 M172 728 l-6 -42 M250 765 l24 -58 M325 750 l-12 -52 M410 760 l18 -55 M515 742 l-8 -42 M650 766 l20 -60 M790 752 l-16 -46 M940 765 l18 -52 M1060 738 l-8 -44" stroke="#2f743e" stroke-width="5"/>
+    <path d="M60 705 l18 -36 M214 720 l-18 -48 M368 735 l30 -64 M590 720 l-24 -55 M730 735 l22 -58 M890 708 l-18 -42 M1110 730 l26 -56" stroke="#8fc36f" stroke-width="4"/>
+  </g>
+
+  <ellipse cx="610" cy="620" rx="310" ry="48" fill="#1e2b20" opacity="0.32"/>
+
+  <g filter="url(#softShadow)">
+    <!-- tail -->
+    <path d="M285 404 C168 345 97 435 64 525 C160 500 194 470 268 438" fill="#281914"/>
+    <path d="M292 430 C182 420 135 515 103 600 C188 555 230 520 300 462" fill="#372018" opacity="0.9"/>
+
+    <!-- far legs -->
+    <path d="M394 505 L440 508 L428 677 L388 677 L380 576 Z" fill="#5c341f"/>
+    <path d="M740 493 L786 505 L812 674 L768 677 L748 574 Z" fill="#5a3320"/>
+    <ellipse cx="407" cy="682" rx="40" ry="14" fill="#1f1815"/>
+    <ellipse cx="789" cy="682" rx="40" ry="14" fill="#1f1815"/>
+
+    <!-- body -->
+    <path d="M265 395 C325 285 460 260 610 282 C760 305 875 388 872 486 C866 585 715 610 520 590 C345 572 230 508 265 395 Z" fill="url(#body)"/>
+    <ellipse cx="570" cy="405" rx="265" ry="120" fill="#b97942" opacity="0.34"/>
+    <path d="M330 355 C455 295 610 312 765 370 C705 425 493 442 315 407 Z" fill="#d69254" opacity="0.28"/>
+
+    <!-- neck and head -->
+    <path d="M780 330 C825 235 880 204 942 240 C905 350 900 436 840 500 C810 458 778 405 780 330 Z" fill="url(#body)"/>
+    <path d="M898 220 C980 175 1084 212 1110 267 C1058 328 957 323 872 277 C868 252 878 234 898 220 Z" fill="#8f522e"/>
+    <ellipse cx="1069" cy="278" rx="58" ry="38" fill="#c88755"/>
+    <circle cx="1085" cy="271" r="7" fill="#171312"/>
+    <circle cx="1000" cy="246" r="10" fill="#171312"/>
+    <circle cx="1004" cy="242" r="3.5" fill="#fff8dc" opacity="0.95"/>
+
+    <!-- ears -->
+    <path d="M913 220 L930 132 L962 232 Z" fill="#8d4f2b"/>
+    <path d="M987 218 L1036 148 L1028 250 Z" fill="#8d4f2b"/>
+    <path d="M931 178 L936 150 L947 205 Z" fill="#e0a06f" opacity="0.7"/>
+
+    <!-- mane -->
+    <path d="M875 225 C805 270 800 365 810 495 C770 445 744 370 773 305 C800 248 836 224 875 225 Z" fill="#2b1a15"/>
+    <path d="M835 260 L760 360 L828 342 Z M852 300 L766 430 L846 400 Z M872 342 L808 510 L883 444 Z" fill="#21130f" opacity="0.95"/>
+
+    <!-- front legs -->
+    <path d="M468 500 L522 504 L510 700 L466 700 L448 580 Z" fill="#7a4322"/>
+    <path d="M647 498 L704 500 L684 704 L640 704 L630 580 Z" fill="#814823"/>
+    <path d="M486 520 C502 585 500 640 486 694" stroke="#d79558" stroke-width="11" opacity="0.42" fill="none"/>
+    <path d="M668 520 C680 582 674 638 658 696" stroke="#d79558" stroke-width="10" opacity="0.34" fill="none"/>
+    <ellipse cx="488" cy="708" rx="44" ry="15" fill="#201814"/>
+    <ellipse cx="662" cy="710" rx="44" ry="15" fill="#201814"/>
+
+    <!-- contours -->
+    <path d="M355 365 C460 315 645 315 778 388" stroke="#f1b070" stroke-width="7" opacity="0.35" fill="none"/>
+    <path d="M350 494 C505 560 700 548 825 470" stroke="#2f1b16" stroke-width="8" opacity="0.28" fill="none"/>
+  </g>
+
+  <g stroke-linecap="round" opacity="0.92">
+    <path d="M280 706 l-22 -70 M335 735 l15 -80 M445 735 l-20 -82 M590 735 l25 -90 M745 724 l-20 -70 M850 735 l18 -76 M980 710 l-22 -55" stroke="#2b7437" stroke-width="7"/>
+    <path d="M260 720 l28 -66 M520 735 l-16 -70 M700 730 l34 -82 M920 730 l-14 -62" stroke="#a7d17a" stroke-width="5"/>
+  </g>
+</svg>
